@@ -4,26 +4,89 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Prodalto, version d'essai</title>
+<title>Prodalto&nbsp;: l'historique de tes projets Ableton Live</title>
+<meta name="description" content="Prodalto garde chaque version de tes projets Ableton Live. Compare-les piste par piste et reviens en arrière quand tu veux.">
+<meta name="theme-color" content="#2b2e29">
+<meta property="og:title" content="Prodalto">
+<meta property="og:description" content="Ne perds plus jamais la bonne version de ton morceau.">
+<meta property="og:image" content="https://prodalto.com/images/historique.webp">
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<h1>Prodalto, version d'essai</h1>
-<p>Prodalto garde chaque version de tes projets Ableton Live. Tu peux essayer, comparer et revenir en arrière. Cette version est réservée à quelques producteurs invités.</p>
-<p><a class="bouton" href="https://github.com/azgame58-ctrl/Prodalto/releases/latest/download/Installer-Prodalto.exe">Télécharger pour Windows</a></p>
-<p class="petit">Version 2.0.0-beta.1, 159 Mo. Empreinte SHA-256 : <code>9e41a09fdff230989fae33222290350f2b8121264c4638c0d7de68d1a8155a43</code></p>
-<h2>Installer</h2>
-<ol>
-<li>Lance le fichier téléchargé. Il faut Windows 10 ou 11 et Ableton Live.</li>
-<li>Windows peut afficher « Windows a protégé votre ordinateur », car l'app n'est pas encore signée. Choisis « Informations complémentaires », puis « Exécuter quand même ».</li>
-<li>Choisis ton pseudo, puis ajoute le dossier d'un morceau en cours.</li>
-</ol>
-<p><b>C'est une première version :</b> garde une copie de tes projets importants ailleurs, et commence avec un seul morceau.</p>
-<p>Il n'y a pas de compte à créer. Tes projets restent sur ton PC et l'app ne nous envoie aucune donnée.</p>
-<p>Une question ou un problème ? Écris à <a href="mailto:prodalto-com@prodalto.com">prodalto-com@prodalto.com</a>.</p>
-<p class="petit">L'app contient Git pour Windows et Git LFS, des logiciels libres. Code source : <a href="https://github.com/git-for-windows/git">Git pour Windows</a> (GPL v2) et <a href="https://github.com/git-lfs/git-lfs">Git LFS</a> (MIT). Prodalto n'est pas affilié à Ableton.</p>
-<footer>Site hébergé par OVH SAS, 2 rue Kellermann, 59100 Roubaix, France</footer>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="haut">
+  <header class="large barre">
+    <a class="marque" href="#"><img src="images/logo.svg" width="36" height="36" alt="">Prodalto</a>
+    <nav aria-label="Principale">
+      <a href="#fonctions">Fonctions</a>
+      <a href="#installer">Installer</a>
+      <a href="#questions">Questions</a>
+    </nav>
+  </header>
+  <section class="large accroche">
+    <h1>Ne perds plus jamais la bonne version de ton morceau.</h1>
+    <p>Prodalto garde l'historique de tes projets Ableton Live. Essaie une idée, compare, reviens en arrière&nbsp;: tout est là.</p>
+    <div class="action">
+      <a class="bouton" href="https://github.com/azgame58-ctrl/Prodalto/releases/latest/download/Installer-Prodalto.exe">Télécharger pour Windows</a>
+      <span>Gratuit pendant la bêta. Windows 10 et 11, 159 Mo.</span>
+    </div>
+  </section>
+</div>
+<main id="contenu">
+  <figure class="large ecran"><img src="images/historique.webp" width="2480" height="1560" alt="Prodalto affiche quatre versions du morceau «&nbsp;Nuit blanche&nbsp;» et les volumes changés dans la dernière."></figure>
+
+  <section class="large" id="fonctions">
+    <h2 class="titre">Fini les «&nbsp;final_v7_<wbr>vraiment_<wbr>final.als&nbsp;»</h2>
+    <div class="duo">
+      <div>
+        <h3>Vois ce qui a changé, piste par piste</h3>
+        <p>Choisis deux versions. Prodalto lit tes sets Ableton et te montre les différences&nbsp;: volumes, tempo, pistes, effets, clips.</p>
+        <p>Avec un export audio dans chaque version, tu passes de l'une à l'autre à l'écoute, sans perdre ta position.</p>
+      </div>
+      <div class="cadre"><img src="images/comparer.webp" width="2480" height="1560" loading="lazy" alt="Comparaison de deux versions&nbsp;: le volume de la voix passe de -4,8 à +1 dB."></div>
+    </div>
+    <dl class="liste">
+      <div><dt>Reviens en arrière</dt><dd>Retrouve une ancienne version du projet, avec les samples rangés dans son dossier.</dd></div>
+      <div><dt>Essaie sans risque</dt><dd>Crée une variante pour un drop plus dur ou un remix. L'original ne bouge pas.</dd></div>
+      <div><dt>Réunis deux idées</dt><dd>Fusionne deux variantes en choisissant piste par piste ce que tu gardes.</dd></div>
+      <div><dt>Travaille comme d'habitude</dt><dd>Quand l'app est ouverte, chaque Ctrl+S dans Ableton garde un instantané du projet.</dd></div>
+    </dl>
+  </section>
+
+  <section class="bande">
+    <div class="large">
+      <h2>Ta musique reste chez toi.</h2>
+      <p>Tes projets et leur historique sont enregistrés sur ton PC. Il n'y a pas de compte à créer et l'app ne nous envoie aucune donnée.</p>
+    </div>
+  </section>
+
+  <section class="large" id="installer">
+    <h2 class="titre">Prêt en trois étapes</h2>
+    <ol class="etapes">
+      <li><h3>Installe Prodalto</h3><p>Télécharge le fichier et lance-le. Tout est inclus.</p></li>
+      <li><h3>Ajoute un morceau</h3><p>Choisis le dossier du projet Ableton, puis crée son historique.</p></li>
+      <li><h3>Continue ton morceau</h3><p>Sauvegarde une version quand une étape te plaît.</p></li>
+    </ol>
+    <p class="note"><b>Windows peut afficher «&nbsp;Windows a protégé votre ordinateur&nbsp;».</b> L'app n'a pas encore de signature reconnue par Microsoft. Pour l'installer, choisis «&nbsp;Informations complémentaires&nbsp;», puis «&nbsp;Exécuter quand même&nbsp;».</p>
+  </section>
+
+  <section class="large" id="questions">
+    <h2 class="titre">Questions fréquentes</h2>
+    <div class="faq">
+      <details><summary>Est-ce que Prodalto modifie mon projet&nbsp;?</summary><p>Créer l'historique et sauvegarder une version ne changent pas ton set Ableton. Il n'est remplacé que si tu le demandes&nbsp;: revenir en arrière, changer de variante, fusionner ou annuler tes changements.</p></details>
+      <details><summary>Est-ce que ça remplace une sauvegarde&nbsp;?</summary><p>Non. L'historique est dans le dossier du projet, sur le même disque. Garde une copie de tes projets importants ailleurs, surtout pendant la bêta.</p></details>
+      <details><summary>Est-ce que ça marche sur Mac ou avec un autre logiciel&nbsp;?</summary><p>Pas pour l'instant. Prodalto fonctionne sur Windows, avec les projets Ableton Live.</p></details>
+      <details><summary>Est-ce que ce sera toujours gratuit&nbsp;?</summary><p>La bêta est gratuite. Une offre payante est prévue plus tard pour ceux qui auront besoin de plus d'espace de partage en ligne.</p></details>
+      <details><summary>Comment vérifier le fichier téléchargé&nbsp;?</summary><p>Version 2.0.0-beta.1. Empreinte SHA-256&nbsp;: <code>9e41a09fdff230989fae33222290350f2b8121264c4638c0d7de68d1a8155a43</code></p></details>
+    </div>
+  </section>
 </main>
+<footer>
+  <div class="large">
+    <div class="pied"><a class="marque" href="#"><img src="images/logo.svg" width="30" height="30" alt="">Prodalto</a><a href="mailto:prodalto-com@prodalto.com">prodalto-com@prodalto.com</a></div>
+    <p>Site hébergé par OVH SAS, 2 rue Kellermann, 59100 Roubaix, France. Prodalto n'est pas affilié à Ableton. L'app contient <a href="https://github.com/git-for-windows/git">Git pour Windows</a> (GPL v2) et <a href="https://github.com/git-lfs/git-lfs">Git LFS</a> (MIT).</p>
+  </div>
+</footer>
 </body>
 </html>
