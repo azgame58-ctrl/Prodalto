@@ -1,0 +1,13 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #f4f5ea; color: #2b2e29; font: 17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 3.5rem 1.4rem 3rem; }
+h1 { font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; letter-spacing: -.03em; margin: 0 0 1rem; }
+h2 { font-size: 1.35rem; margin: 2.2rem 0 .6rem; }
+a { color: inherit; }
+li { margin-bottom: .4rem; }
+.bouton { display: inline-block; margin-top: .6rem; padding: .85rem 1.7rem; border-radius: 999px; background: #d9e84a; color: #20231e; font-weight: 700; text-decoration: none; }
+.bouton:hover { background: #cbdb35; }
+a:focus-visible { outline: 3px solid #2b2e29; outline-offset: 3px; }
+.petit { font-size: .88rem; color: #555a4e; }
+code { overflow-wrap: anywhere; }
+footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #d3d8bd; font-size: .88rem; color: #555a4e; }
